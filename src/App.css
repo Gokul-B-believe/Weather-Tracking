@@ -85,6 +85,7 @@ input[type='text'] {
   height: 100vh;
   color: white;
   font-family: Arial, sans-serif;
+  background-color: rgb(78, 105, 127);
 }
 
 .pages {
